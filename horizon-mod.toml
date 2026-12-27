@@ -1,0 +1,13 @@
+﻿id = "villager_refresh"
+name = "村民交易刷新"
+version = "0.2.3"
+description = "打开村民交易界面后，点击交易列表右上角的小方形「刷」按钮，即可重新抽取当前村民或流浪商人的交易物品，并立即回到原来的交易界面；适合刷附魔书和好交易，单人、局域网及装有同版本模组的服务器可用。"
+authors = ["NCLR mods"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "112a39b0e0a6beadf3ec14d4ffe1f85f0956a9f45fe4f1a408514463eb6688128912a50695addc6803fcdea11ed7a07fe6b1c575dcd53274a4613f93a84973f8"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
